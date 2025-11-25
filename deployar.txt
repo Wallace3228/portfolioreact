@@ -1,0 +1,8 @@
+Deployar:
+    rm -rf dist
+    npm run build
+    npm run deploy
+
+
+Test local:
+    npm run dev
